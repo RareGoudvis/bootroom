@@ -6,4 +6,4 @@ De gsm-kant van Bootroom: een training lezen op het veld en een wedstrijd begele
 Deze repo bevat alleen de gebouwde website. Een plan zit in de link zelf, na de `#`,
 en komt dus nooit op deze server terecht.
 
-Versie 1.1.0.
+Versie 1.1.1.
