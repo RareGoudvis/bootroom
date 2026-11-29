@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- Bootroom Mobile. Its own page, its own build: vite.mobile.config.ts. -->
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- No viewport-fit=cover: the page stays inside the safe area, so a button along the bottom
+         never sits under an iPhone's home bar. No maximum-scale either, because pinch-zoom is how
+         a coach without his glasses reads a drill. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#08415c" />
+    <!-- Light only, and the browser may not darken it either: see mobiel.css. -->
+    <meta name="color-scheme" content="only light" />
+    <meta
+      name="description"
+      content="Trainingen en wedstrijden uit Bootroom, op de telefoon."
+    />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icons/bootroom.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Bootroom" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <title>Bootroom Mobile</title>
+    <script type="module" crossorigin src="./assets/index-KyVqfiYF.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CBf-Klcd.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
