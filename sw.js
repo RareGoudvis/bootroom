@@ -1,6 +1,6 @@
 // Gegenereerd door vite.mobile.config.ts — niet met de hand aanpassen.
-const VERSIE = "1.1.1-e7a4ca6ad16c";
-const BESTANDEN = ["./assets/index-B383RISQ.css","./assets/index-DZ0DkqU9.js","./assets/ubuntu-latin-400-normal-CQJ26Fy6.woff2","./assets/ubuntu-latin-400-normal-ChuJk2Dr.woff","./assets/ubuntu-latin-500-normal-BMp9VhBY.woff","./assets/ubuntu-latin-500-normal-CnjGCQfM.woff2","./assets/ubuntu-latin-700-normal-DAmh8SsM.woff","./assets/ubuntu-latin-700-normal-DlYwEzNn.woff2","./icons/apple-touch-icon.png","./icons/bootroom.svg","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-192.png","./icons/maskable-512.png","./index.html","./manifest.webmanifest"];
+const VERSIE = "1.2.0-ddd2f302ac01";
+const BESTANDEN = ["./assets/index-D42Qm-xt.css","./assets/index-Hwdoe_IJ.js","./assets/ubuntu-latin-400-normal-CQJ26Fy6.woff2","./assets/ubuntu-latin-400-normal-ChuJk2Dr.woff","./assets/ubuntu-latin-500-normal-BMp9VhBY.woff","./assets/ubuntu-latin-500-normal-CnjGCQfM.woff2","./assets/ubuntu-latin-700-normal-DAmh8SsM.woff","./assets/ubuntu-latin-700-normal-DlYwEzNn.woff2","./icons/apple-touch-icon.png","./icons/bootroom.svg","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-192.png","./icons/maskable-512.png","./index.html","./manifest.webmanifest"];
 
 /* global VERSIE, BESTANDEN */
 /**
